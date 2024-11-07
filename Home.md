@@ -1,1 +1,1 @@
-Welcome to the records wiki!
+Records 설계
